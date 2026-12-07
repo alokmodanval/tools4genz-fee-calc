@@ -1,0 +1,13 @@
+{
+  "name": "tools4genz-feecalc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stripe, PayPal, Shopify & Etsy Fee and Profit Calculator for Tools4Genz",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

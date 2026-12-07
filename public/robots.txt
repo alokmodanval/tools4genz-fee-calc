@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://feecalc.tools4genz.com/sitemap.xml
