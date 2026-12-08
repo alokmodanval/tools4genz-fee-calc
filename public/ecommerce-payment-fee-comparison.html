@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopify vs Etsy vs Stripe Payment Fee Comparison | Tools4Genz FeeCalc</title>
+  <meta name="description" content="Side-by-side breakdown of payment and marketplace fees on Shopify, Stripe, PayPal, and Etsy across common order values." />
+  <meta name="keywords" content="ecommerce fee comparison, payment processing fee calculator, reverse fee calculator, tools4genz feecalc" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Tools4Genz (Alok Modanwal)" />
+  <link rel="canonical" href="https://feecalc.tools4genz.com/ecommerce-payment-fee-comparison.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <meta property="og:title" content="Shopify vs Etsy vs Stripe Payment Fee Comparison | Tools4Genz FeeCalc" />
+  <meta property="og:description" content="Side-by-side breakdown of payment and marketplace fees on Shopify, Stripe, PayPal, and Etsy across common order values." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://feecalc.tools4genz.com/ecommerce-payment-fee-comparison.html" />
+  <meta property="og:site_name" content="Tools4Genz FeeCalc" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Shopify vs Etsy vs Stripe Payment Fee Comparison" />
+  <meta name="twitter:description" content="Side-by-side breakdown of payment and marketplace fees on Shopify, Stripe, PayPal, and Etsy across common order values." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is the fee calculated on Ecommerce Fee Comparison?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Standard fee = (Amount x 2.9%) + $0.30."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I charge enough so I keep 100% of my target?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the Reverse-Charge formula: Gross = (Target + $0.30) / (1 - 0.0290)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I customize the percentage for international cards?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, click the preset button above to adjust both % and fixed fees live."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Tools4Genz",
+      "item": "https://tools4genz.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tools4Genz FeeCalc",
+      "item": "https://feecalc.tools4genz.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Ecommerce Payment Processing Fee Comparison",
+      "item": "https://feecalc.tools4genz.com/ecommerce-payment-fee-comparison.html"
+    }
+  ]
+}
+  </script>
+  <style>
+    :root{--bg:#f8fafc;--card:#ffffff;--border:#e2e8f0;--text:#0f172a;--muted:#475569;--blue:#2563eb;--blue-dark:#1d4ed8;--soft:#eff6ff;}
+    *{box-sizing:border-box;}
+    body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;min-height:100vh;display:flex;flex-direction:column;}
+    a{color:var(--blue);text-decoration:none;}
+    a:hover{text-decoration:underline;}
+    .wrap{max-width:960px;margin:0 auto;padding:0 20px;width:100%;}
+    header{background:var(--card);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20;}
+    .hdr{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px;flex-wrap:wrap;padding:10px 0;}
+    .brand{font-weight:700;font-size:1.05rem;color:var(--text);display:inline-flex;align-items:center;gap:8px;}
+    .badge{background:var(--soft);color:var(--blue);border:1px solid #bfdbfe;border-radius:999px;padding:2px 10px;font-size:0.75rem;font-weight:600;}
+    .nav{display:flex;gap:12px;flex-wrap:wrap;font-size:0.9rem;font-weight:500;}
+    .nav a{color:var(--muted);padding:4px 8px;border-radius:6px;}
+    .nav a:hover{color:var(--blue);background:var(--soft);text-decoration:none;}
+    main{flex:1;padding:32px 0 48px;}
+    .crumbs{font-size:0.84rem;color:var(--muted);margin-bottom:14px;}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:30px;box-shadow:0 4px 20px rgba(15,23,42,0.04);}
+    h1{margin:0 0 10px;font-size:1.85rem;line-height:1.25;}
+    .lead{margin:0 0 20px;color:var(--muted);font-size:1rem;}
+    .cta-bar{background:var(--soft);border:1px solid #bfdbfe;border-radius:12px;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:26px;}
+    .btn{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;padding:11px 18px;border-radius:8px;font-weight:600;font-size:0.95rem;}
+    .btn:hover{background:var(--blue-dark);text-decoration:none;}
+    h2{margin:26px 0 12px;font-size:1.22rem;border-bottom:1px solid var(--border);padding-bottom:6px;}
+    table{width:100%;border-collapse:collapse;margin:12px 0 20px;font-size:0.94rem;}
+    th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--border);}
+    th{background:#f1f5f9;font-weight:600;color:var(--text);}
+    ul{padding-left:20px;color:#334155;}
+    li{margin-bottom:6px;}
+    .faq-list{display:grid;gap:10px;margin-top:12px;}
+    .faq-item{background:#f8fafc;border:1px solid var(--border);border-radius:10px;padding:12px 16px;}
+    .faq-item summary{cursor:pointer;font-weight:600;font-size:0.96rem;}
+    .faq-item p{margin:8px 0 0;color:var(--muted);font-size:0.92rem;}
+    .rel-grid{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
+    .rel-pill{background:#f1f5f9;border:1px solid var(--border);border-radius:999px;padding:6px 13px;font-size:0.85rem;color:var(--text);font-weight:500;}
+    .rel-pill:hover{border-color:var(--blue);color:var(--blue);background:var(--soft);text-decoration:none;}
+    footer{background:var(--card);border-top:1px solid var(--border);padding:20px 0;font-size:0.86rem;color:var(--muted);}
+    .ftr{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center;}
+    @media(max-width:640px){.card{padding:22px 18px;}h1{font-size:1.45rem;}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hdr">
+      <a href="/" class="brand"><span>Tools4Genz FeeCalc</span><span class="badge">Tools4Genz</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Interactive Calculator</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/privacy-policy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <div class="crumbs"><a href="https://tools4genz.com/">Tools4Genz</a> &rsaquo; <a href="/">Tools4Genz FeeCalc</a> &rsaquo; Ecommerce Payment Processing Fee Comparison</div>
+      <article class="card">
+        <h1>Ecommerce Payment Processing Fee Comparison</h1>
+        <p class="lead">Side-by-side breakdown of payment and marketplace fees on Shopify, Stripe, PayPal, and Etsy across common order values.</p>
+
+        <div class="cta-bar">
+          <div>
+            <strong>Want to customize taxes, deductions, or extra options?</strong><br />
+            <span style="font-size:0.9rem;color:#475569;">Launch the live calculator pre-filled with this preset in one click.</span>
+          </div>
+          <a class="btn" href="/?platform=shopify_basic&amp;amount=500">Open Ecommerce Fee Comparison Preset &rarr;</a>
+        </div>
+
+        <h2>Sample Fee &amp; Reverse-Charge Table (2.9% + $0.30)</h2>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead><tr><th>Invoice / Order</th><th>Processing Fee</th><th>Net You Keep</th><th>Charge to Net 100%</th></tr></thead>
+            <tbody>
+            <tr><td style="font-weight:600;color:#0f172a;">$50.00</td><td>$1.75</td><td>$48.25</td><td>$51.80</td></tr>
+            <tr><td style="font-weight:600;color:#0f172a;">$100.00</td><td>$3.20</td><td>$96.80</td><td>$103.30</td></tr>
+            <tr><td style="font-weight:600;color:#0f172a;">$250.00</td><td>$7.55</td><td>$242.45</td><td>$257.78</td></tr>
+            <tr><td style="font-weight:600;color:#0f172a;">$500.00</td><td>$14.80</td><td>$485.20</td><td>$515.24</td></tr>
+            <tr><td style="font-weight:600;color:#0f172a;">$1,000.00</td><td>$29.30</td><td>$970.70</td><td>$1,030.18</td></tr>
+            <tr><td style="font-weight:600;color:#0f172a;">$2,500.00</td><td>$72.80</td><td>$2,427.20</td><td>$2,574.97</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Fee Optimization Tips</h2>
+        <ul>
+          <li>Direct DTC stores on Shopify Payments or Stripe keep ~96.8% on a $100 order vs ~90% on marketplaces like Etsy.</li>
+          <li>Factor fixed per-order fees ($0.30–$0.49) heavily on low-AOV items under $15.</li>
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How is the fee calculated on Ecommerce Fee Comparison?</summary>
+            <p>Standard fee = (Amount x 2.9%) + $0.30.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I charge enough so I keep 100% of my target?</summary>
+            <p>Use the Reverse-Charge formula: Gross = (Target + $0.30) / (1 - 0.0290).</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I customize the percentage for international cards?</summary>
+            <p>Yes, click the preset button above to adjust both % and fixed fees live.</p>
+          </details>
+        </div>
+
+        <h2>Related Guides &amp; Calculators</h2>
+        <div class="rel-grid">
+          <a class="rel-pill" href="/">Main Interactive Tool</a>
+          <a class="rel-pill" href="/stripe-fee-calculator.html">Stripe Fee Calculator</a>
+          <a class="rel-pill" href="/stripe-international-fee-calculator.html">Stripe International Fee Calc</a>
+          <a class="rel-pill" href="/paypal-fee-calculator.html">PayPal Fee Calculator</a>
+          <a class="rel-pill" href="/paypal-invoice-fee-calculator.html">PayPal Invoice Fee Calc</a>
+          <a class="rel-pill" href="/shopify-fee-calculator.html">Shopify Fee Calculator</a>
+          <a class="rel-pill" href="/etsy-fee-calculator.html">Etsy Fee Calculator</a>
+          <a class="rel-pill" href="/reverse-paypal-fee-calculator.html">Reverse PayPal Fee Calc</a>
+          <a class="rel-pill" href="/reverse-stripe-fee-calculator.html">Reverse Stripe Fee Calc</a>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap ftr">
+      <span>&copy; 2026 <a href="https://tools4genz.com/">Tools4Genz</a> &middot; Operated by Alok Modanwal</span>
+      <nav style="display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/privacy-policy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

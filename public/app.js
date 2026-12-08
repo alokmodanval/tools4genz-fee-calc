@@ -83,5 +83,17 @@
   );
 
   [currencyEl, amountInput].forEach((el) => el.addEventListener("input", calculate));
+
+  const qp = new URLSearchParams(window.location.search);
+  const qPlat = qp.get("platform");
+  if (qPlat && PRESETS[qPlat]) {
+    platformSelect.value = qPlat;
+    pctFee.value = String(PRESETS[qPlat].pct);
+    fixedFee.value = String(PRESETS[qPlat].fixed);
+  }
+  const qAmt = qp.get("amount");
+  if (qAmt && !isNaN(Number(qAmt))) {
+    amountInput.value = qAmt;
+  }
   calculate();
 })();
